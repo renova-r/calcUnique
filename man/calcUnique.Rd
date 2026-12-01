@@ -21,7 +21,7 @@ The normal output of \code{.f} as long as it is of the same length os \code{x}
 \description{
 In importing and working with tidy data, it is common to have index columns, often including time stamps
 that are far from unique. Some funcitons to work with these such as text conversion, various \code{grep()}-based
-functions, and often the /code{cut()} function are relatively slow when working with tens of millions of rows or more.
+functions, and often the \code{cut()} function are relatively slow when working with tens of millions of rows or more.
 }
 \details{
 This wrapper function pares down the items to process to only unique values using hte \code{unique()} function.
